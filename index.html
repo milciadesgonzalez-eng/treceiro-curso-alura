@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+    <title>Nosso primeiro site</title>
+</head>
+
+<body>
+    <header>
+        <h1>Meu blog</h1>
+        <p>Vou compartilhar conhecimentos com você</p>
+        <img src="./images.jpg" alt="imagem um">
+    </header>
+    <main>
+        <div>
+            <h2>futebol</h2>
+            <p>Por: Milciades riveros</p>
+            <p>porque tem 11 jogadores no futebol: por causa de tradições das escolas inglesas do século XIX.</p>
+        </div>
+        <button>❤️ <span>0</span></button>
+        <button>🫤 <span>0</span></button>
+        <button>😐 <span>0</span></button>
+        <div>
+            <h2>Meu sonho</h2>
+            <p>Milciades riveros</p>
+            <p>Meu sonho e poder comquistar um ferari</p>
+        </div>
+        <button>❤️ <span>0</span></button>
+        <button>🫤 <span>0</span></button>
+        <button>😐 <span>0</span></button>
+    </main>
+</body>
+<script>
+    const botoes = document.querySelectorAll("button");
+    botoes.forEach(function (botao) {
+        botao.addEventListener("click", botaoClicado);
+        function botaoClicado() {
+            let texto = botao.querySelector("span");
+            texto.textContent++;
+        }
+    })
+</script>
+
+</html>
